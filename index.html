@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bites to bites</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<header class="fixed top-0 left-0 w-full bg-[#d4a373] shadow-md z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+    <h1 class="text-2xl font-bold text-[#432818]">🍪 Bites to Bites</h1>
+    <nav>
+      <ul class="flex space-x-6 text-[#432818] font-medium">
+        <li><a href="#home" class="hover:text-[#7f5539]">Home</a></li>
+        <li><a href="#menu" class="hover:text-[#7f5539]">Menu</a></li>
+        <li><a href="#about" class="hover:text-[#7f5539]">About</a></li>
+        <li><a href="#contact" class="hover:text-[#7f5539]">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+       <section id="home" class="h-screen bg-cover bg-center flex flex-col items-center justify-center text-center relative"
+  style="background-image: url('cafe.jpeg');">
+  
+  <!-- Overlay biar teksnya tetap jelas -->
+  <div class="absolute inset-0 bg-black/40"></div>
+
+  <div class="relative z-10">
+    <h2 class="text-5xl font-serif italic font-bold text-white">Selamat Datang</h2>
+    <p class="mt-4 text-lg text-white">Every bite tells a story...</p>
+    <a href="#menu" 
+       class="mt-6 inline-block px-6 py-3 bg-white text-[#432818] font-semibold rounded-lg shadow-md hover:bg-[#7f5539]">
+       Explore Menu
+    </a>
+  </div>
+</section>
+  <section id="menu" class="max-w-7xl mx-auto py-4 bg-white">
+    <h3 class="text-3xl font-bold text-center text-[#432818] mb-10">our menu</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-[#d4a373] rounded-lg shadow-md p-6 text-center">
+        <img src="coffee _3.jpeg" alt="moon blend">
+        <h4 class="font-bold text-xl text-[#432818]">moon blend</h4>
+        <p class="text-[#432818] mt-2">smooth, creamy, and dreamy coffe blend.</p>
+      </div>
+      <div class="bg-[#d4a373] rounded-lg shadow-md p-6 text-center">
+        <img src="Spanish latte 🍺.jpeg" alt="Arabica taste">
+        <h4 class="font-bold text-xl text-[#432818]">Arabica taste</h4>
+        <p class="text-[#432818] mt-2">rich aroma from 100% Arabica beans.</p>
+      </div>
+        <div class="bg-[#d4a373] rounded-lg shadow-md p-6 text-center">
+        <img src="download (10).jpeg" alt="cookiesbyme">
+        <h4 class="font-bold text-xl text-[#432818]">cookiesbyme</h4>
+        <p class="text-[#432818] mt-2">sweet homemade cookies full of love.</p>
+      </div>
+    </div>
+  </section>
+<section id="about" class="bg-[#BCA88D] py-16 text-center">
+  <h3 class="text-3xl font-bold text-[#432818] mb-6">About Us</h3>
+  <p class="max-w-2xl mx-auto text-[#432818]  mb-8">
+    Bites to Bites was founded on February 22, 2025.  
+    Our bakery brings a story in every single bite.
+  </p>
+  <div class="flex justify-center">
+    <img src="cafe.jpeg" alt="About Bites to Bites" 
+         class="w-40 h-40 object-cover rounded-full shadow-lg border-4 border-[#d4a373]">
+  </div>
+</section>
+
+  <section id="contact" class="py-16 px-4 bg-white">
+    <div class="max-w-4xl mx-auto text-center">
+      <h3 class="text-3xl font-bold text-[#432818] mb-6">contact us</h3>
+      <p class="text-[#432818] mb-8">jl.manis no. 21, jakarta <br>
+         0822-8347-7746
+        </p>
+
+        <!-- sosial media -->
+         <div class="flex justify-center space-x-6">
+           <a href="https://www.instagram.com/i.bunlawoo/" target="_blank"
+           class="w-14 h-14 flex items-center justify-center rounded-full bg-[#432818]  text-white text-2xl shadow-md transition duration-300 hover:scale-110">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+           <a href="https://www.facebook.com/naisya.azhatila.5" target="_blank"
+           class="w-14 h-14 flex items-center justify-center rounded-full bg-[#432818] text-white text-2xl shadow-md transition duration-300 hover:scale-110">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+           <a href="https://www.tiktok.com/id-ID/" target="_blank"
+           class="w-14 h-14 flex items-center justify-center rounded-full bg-[#432818] text-white text-2xl shadow-md transition duration-300 hover:scale-110">
+            <i class="fa-brands fa-tiktok"></i>
+          </a>
+         </div>
+    </div>
+  </section>
+
+  <footer class="bg-[#432818] text-white py-6 mt-10">
+     <div class="max-w-7xl mx-auto px-4 flex items-center justify-center">
+      <p class="text-sm">&copy; 2025 bites to bites. All Rights Reserved.</p>
+     
+     </div>
+  </footer>
+</body>
+</html>
